@@ -11,7 +11,8 @@
       "categories": ["featured"],
       "sourceRepo": "prettier/prettier",
       "iconUrl": "https://avatars.githubusercontent.com/u/25822731?s=96",
-      "downloadRepo": null,
+      "downloadRepo": "MicroHealthLLC/appdev-extensions",
+      "downloadPath": "plugins/prettier",
       "sha256": null
     },
     {
@@ -24,7 +25,8 @@
       "categories": ["featured"],
       "sourceRepo": "eslint/eslint",
       "iconUrl": "https://avatars.githubusercontent.com/u/6019716?s=96",
-      "downloadRepo": null,
+      "downloadRepo": "MicroHealthLLC/appdev-extensions",
+      "downloadPath": "plugins/eslint",
       "sha256": null
     },
     {
@@ -37,7 +39,8 @@
       "categories": ["featured"],
       "sourceRepo": "postmanlabs/postman-app-support",
       "iconUrl": "https://avatars.githubusercontent.com/u/10251060?s=96",
-      "downloadRepo": null,
+      "downloadRepo": "MicroHealthLLC/appdev-extensions",
+      "downloadPath": "plugins/postman",
       "sha256": null
     }
   ]

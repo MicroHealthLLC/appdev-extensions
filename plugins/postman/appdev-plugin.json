@@ -1,0 +1,5 @@
+{
+  "name": "postman",
+  "version": "1.0.0",
+  "description": "Send API requests, run Postman collections with Newman, and generate collections from your code."
+}

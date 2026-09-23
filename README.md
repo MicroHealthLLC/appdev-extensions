@@ -18,6 +18,10 @@ reported — it never blanks the marketplace.
 - **Schema changes**: bump `schemaVersion` and teach the app the new shape
   first — readers reject versions they do not know rather than half-parsing.
 
+## Plugins kept here
+
+`plugins/<id>/` holds AppDev plugin packages (`appdev-plugin.json` plus `commands/`, `skills/`, `hooks.json`). The manifest `name` must equal the catalog `id` — AppDev refuses an install whose names differ. Installing clones this repository with the person's saved GitHub token and keeps only that folder.
+
 ## Entry fields
 
 | Field | Meaning |
@@ -29,4 +33,5 @@ reported — it never blanks the marketplace.
 | `sourceRepo` | The upstream project (`owner/repo`), display/link only. |
 | `iconUrl` | Icon image, or `null` for the app's fallback tile. |
 | `downloadRepo` | Where the installable AppDev plugin release lives (`owner/repo`), `null` until one exists. NOT the upstream repo — upstream ships no AppDev plugin. |
+| `downloadPath` | The plugin's folder inside `downloadRepo` (`plugins/<id>` for the plugins kept in this repo), or `null` when the repository root is the plugin. Builds older than this field clone the root and report that it has no `appdev-plugin.json`. |
 | `sha256` | Pinned digest of the plugin archive `downloadRepo` releases, `null` until one exists. |

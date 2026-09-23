@@ -1,0 +1,5 @@
+{
+  "name": "prettier",
+  "version": "1.0.0",
+  "description": "Formats the files the agent edits with the project's own Prettier, and adds /format and /format-check."
+}

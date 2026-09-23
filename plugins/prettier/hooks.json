@@ -1,0 +1,10 @@
+{
+  "//": "After an edit, formats the files that just changed with the PROJECT's own Prettier. Does nothing in a project without Prettier installed.",
+  "PostToolUse": [
+    {
+      "matcher": "^(write_file|search_replace|rename_file)$",
+      "command": "node \"${APPDEV_PLUGIN_ROOT}/scripts/format-changed.mjs\"",
+      "timeout": 60
+    }
+  ]
+}

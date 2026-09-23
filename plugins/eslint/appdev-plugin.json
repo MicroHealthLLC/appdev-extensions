@@ -1,0 +1,5 @@
+{
+  "name": "eslint",
+  "version": "1.0.0",
+  "description": "Runs the project's own ESLint and fixes what it reports: /lint, /lint-fix, and an ESLint skill."
+}
